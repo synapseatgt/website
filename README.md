@@ -2,7 +2,7 @@
 
 The website for **Synapse**, the neurotechnology club at Georgia Tech.
 
-- **Live site:** https://synapseatgt.github.io/website/ (until a custom domain is connected — see [docs/DOMAIN-DNS.md](docs/DOMAIN-DNS.md))
+- **Live site:** https://synapseatgt.org (domain details in [docs/DOMAIN-DNS.md](docs/DOMAIN-DNS.md))
 - **Edit content:** https://app.pagescms.org → Sign in with GitHub → `synapseatgt/website`
 - **Who to ask:** the website lead listed in [docs/ACCOUNTS.md](docs/ACCOUNTS.md)
 

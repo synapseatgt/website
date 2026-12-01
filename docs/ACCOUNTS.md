@@ -11,7 +11,7 @@ _Last reviewed: 11/14/26 by Krithi Iyer
 | GitHub team `web` (maintain) | GitHub org | Org owners | — | Developers |
 | Pages CMS app | Installed on the org's repo | Org owners | — | Access follows GitHub teams. Review email collaborators each handoff. |
 | Forms Google account | [Synapse Google account] | [President], [Website lead] | Recovery phone/email of two officers; codes in vault | Officers get editor access with their own accounts |
-| Domain registrar | [n/a until bought] | [President / Treasurer / Website lead] | 2FA; codes in vault | Auto-renew + registrar lock on |
+| Domain registrar (Porkbun, synapseatgt.org) | [club account] | [President / Treasurer / Website lead] | 2FA; codes in vault | Auto-renew + registrar lock on |
 | Password manager vault | [e.g. Bitwarden organisation] | [President], [Website lead] | — | Only for logins that can't be individual |
 | Instagram | [handle] | [ ], [ ] | | |
 

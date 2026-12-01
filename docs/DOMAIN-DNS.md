@@ -2,13 +2,28 @@
 
 ## Current state
 
-- Address: **https://synapseatgt.github.io/website/** (GitHub's free address; no DNS to manage).
-- Custom domain: **not yet decided** — see the technical proposal, §4.
+- Address: **https://synapseatgt.org** (connected 1 December 2026).
+- `www.synapseatgt.org` and `synapseatgt.github.io/website/` both forward to it.
+- Registrar: **Porkbun**. DNS is managed in Porkbun (Account → Domain Management → DNS).
+- Domain verified in the GitHub organization (Settings → Pages), which stops anyone else claiming it on GitHub.
 
-## Plan
+### DNS records at Porkbun
 
-1. Email `Vanity-URLs@office365.gatech.edu` asking for `synapse.gtorg.gatech.edu` as a **CNAME to `synapseatgt.github.io`**, and whether advisor approval is needed.
-2. If GT says no (or the alias can't point outside GT), buy `synapseatgt.org` **only after Institute Communications confirms in writing**, using the Synapse organisational account, club funds, auto-renew on, registrar lock on, 2FA on.
+| Type | Host | Answer | Why |
+| --- | --- | --- | --- |
+| A | *(blank)* | 185.199.108.153 | GitHub Pages |
+| A | *(blank)* | 185.199.109.153 | GitHub Pages |
+| A | *(blank)* | 185.199.110.153 | GitHub Pages |
+| A | *(blank)* | 185.199.111.153 | GitHub Pages |
+| AAAA | *(blank)* | 2606:50c0:8000::153 | GitHub Pages (IPv6) |
+| AAAA | *(blank)* | 2606:50c0:8001::153 | GitHub Pages (IPv6) |
+| AAAA | *(blank)* | 2606:50c0:8002::153 | GitHub Pages (IPv6) |
+| AAAA | *(blank)* | 2606:50c0:8003::153 | GitHub Pages (IPv6) |
+| CNAME | www | synapseatgt.github.io | `www` address |
+| TXT | _github-pages-challenge-synapseatgt | *(code from GitHub)* | GitHub domain verification; keep it |
+
+Don't delete any of these. Porkbun's default "parking" records (pointing to `pixie.porkbun.com`) must stay deleted.
+GitHub's current IP list: <https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site>
 
 ## Connecting a custom domain
 
@@ -26,9 +41,10 @@
 
 | Item | Value |
 | --- | --- |
-| Domain | _not set_ |
-| Registrar / owner | _n/a_ |
-| Renewal date | _n/a_ |
-| Auto-renew | _n/a_ |
-| DNS records | _n/a_ |
+| Domain | synapseatgt.org |
+| Registrar / owner | Porkbun, account: [club account email] |
+| Bought | 1 December 2026 |
+| Renewal date | [check in Porkbun] |
+| Auto-renew | [confirm ON in Porkbun] |
+| DNS records | See table above |
 | Where the registrar login is stored | Password manager vault (see ACCOUNTS.md) |

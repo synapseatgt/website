@@ -6,11 +6,11 @@ import { unified } from '@astrojs/markdown-remark';
 /*
  * SITE_URL and BASE_PATH are set by the GitHub Actions workflow from the
  * GitHub Pages settings, so the same code works on
- *   https://synapseatgt.github.io/website/  (base "/website")
- * and later on a custom domain                (base "/").
+ *   https://synapseatgt.org            (custom domain, base "/")
+ *   https://synapseatgt.github.io/website/  (if the domain is ever removed)
  * Locally they are unset and the site runs at http://localhost:4321/.
  */
-const site = process.env.SITE_URL || 'https://synapseatgt.github.io';
+const site = process.env.SITE_URL || 'https://synapseatgt.org';
 const base = process.env.BASE_PATH || '/';
 
 /**
