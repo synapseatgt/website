@@ -4,7 +4,7 @@ summary: >-
   The team will build a brain-computer interface that lets a player play a full
   game of chess using only their brain signals. 
 category: Engineering Projects
-status: Planned
+status: Recruiting
 featured: false
 leads:
   - William Xu
@@ -15,6 +15,8 @@ skills:
   - Data Collection
 goals: Demo, potential poster, and a technical blogpost.
 start_date: 2027-01-11
+end_date: 2026-12-04
+recruitment_url: https://forms.gle/weTRYAQHNMHxLDeJ9
 draft: false
 ---
 The team will build a brain-computer interface that lets a player play a full game of chess using only their brain signals. We'll use SSVEP, the brain's response to a flickering light. Each piece with a legal move flickers at its own rate, and the player simply looks at the piece they want, then at its destination square, then at a Confirm or Undo tile. Chess is a great fit for this because it's slow, turn-based, and every move only needs a handful of choices. We'll record EEG from electrodes over the visual cortex, whether that be Oz, O1, or O2, using our Cerelog board and Ultracortex headset.
