@@ -15,7 +15,6 @@ skills:
   - Data Collection
 goals: Demo, potential poster, and a technical blogpost.
 start_date: 2027-01-11
-end_date: 2026-12-04
 recruitment_url: https://forms.gle/weTRYAQHNMHxLDeJ9
 draft: false
 ---
